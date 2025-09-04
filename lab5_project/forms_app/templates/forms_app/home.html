@@ -1,0 +1,40 @@
+{% extends 'forms_app/base.html' %}
+
+{% block content %}
+    <div class="home">
+        <h1>Welcome to Forms and Security Demo</h1>
+        <p>This application demonstrates three different ways to create forms in Django and various security measures.</p>
+
+        <div class="features">
+            <div class="feature">
+                <h2>Model Forms</h2>
+                <p>Create forms directly from Django models with automatic validation and field generation.</p>
+                <a href="{% url 'profile' %}" class="btn">Try Profile Form</a>
+            </div>
+
+            <div class="feature">
+                <h2>Custom Forms</h2>
+                <p>Create forms from scratch with custom validation and widgets.</p>
+                <a href="{% url 'contact' %}" class="btn">Try Contact Form</a>
+            </div>
+
+            <div class="feature">
+                <h2>Extended Forms</h2>
+                <p>Extend Django's built-in forms for authentication and user management.</p>
+                <a href="{% url 'register' %}" class="btn">Try Registration Form</a>
+            </div>
+        </div>
+
+        <div class="security-features">
+            <h2>Security Features Demonstrated</h2>
+            <ul>
+                <li>CSRF Protection</li>
+                <li>Input Validation</li>
+                <li>Authentication and Authorization</li>
+                <li>Secure Password Handling</li>
+                <li>Permission-based Access Control</li>
+                <li>Email Security</li>
+            </ul>
+        </div>
+    </div>
+{% endblock %}

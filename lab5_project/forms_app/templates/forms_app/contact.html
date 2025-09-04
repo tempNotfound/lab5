@@ -1,0 +1,12 @@
+{% extends 'forms_app/base.html' %}
+
+{% block content %}
+    <div class="form-container">
+        <h1>Contact Us</h1>
+        <form method="post">
+            {% csrf_token %}
+            {{ form.as_p }}
+            <button type="submit" class="btn">Send Message</button>
+        </form>
+    </div>
+{% endblock %}
